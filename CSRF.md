@@ -10,3 +10,5 @@ CSRF Token is mainly used for all web apps while login to form .
 **Framework use CSRF**
 Spring Security Framework uses the CSRF by default.
 For Rest API they make use of Tokens. // disable CSRF
+
+CSRF Token make use of them in every state-changing form (POST, PUT, DELETE).
