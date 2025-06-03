@@ -1,5 +1,5 @@
 **Default Authentication** 
-Add username and paswword in the application .properties file to authenticate Login form.
+Add username and password in the application .properties file to authenticate Login form.
 
 **Customize Authentication**
 1. Provide our own Aunthentication Provider to convert unauthenticate object to Authentication obejct
