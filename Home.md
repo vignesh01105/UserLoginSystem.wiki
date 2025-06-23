@@ -3,4 +3,5 @@ Welcome to the UserLoginSystem wiki!
 * CSRF
 * Customize configuration
 * Authentication Provider
+* BCrypt Password Encoder
 * JWT Tokens
