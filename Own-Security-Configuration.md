@@ -6,5 +6,5 @@
 
 1. Ask Spring to tell I have own Configuration Class file.
 2. Dont use Default Configuration.
-3. Disable CSRF, to ensure that create new session whenever you made any request.
+3. Disable CSRF, to ensure that rest api are going to use token based authentication (JWT).
 
