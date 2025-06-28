@@ -5,3 +5,4 @@ Welcome to the UserLoginSystem wiki!
 * Authentication Provider
 * BCrypt Password Encoder
 * JWT Tokens
+* Implementation of JWT
